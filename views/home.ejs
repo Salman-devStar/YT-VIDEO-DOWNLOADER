@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube Downloader</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/socket.js"></script>
+  </head>
+  <body>
+    <h1>YouTube Downloader</h1>
+
+    <form action="/download" method="POST">
+      <input type="text" name="url" placeholder="Paste YouTube URL" required />
+
+      <button type="submit">Download</button>
+    </form>
+    <hr />
+    <div class="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+
+    <p id="percentage">0%</p>
+  </body>
+</html>

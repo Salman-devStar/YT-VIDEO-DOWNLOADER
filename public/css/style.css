@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 80px;
+}
+
+input {
+  width: 400px;
+  padding: 12px;
+}
+
+button {
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.progress-container {
+  width: 500px;
+  height: 25px;
+  background: #ddd;
+  margin: 30px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  width: 0%;
+  height: 100%;
+  background: green;
+  transition: 0.2s;
+}
+
+#percentage {
+  font-size: 22px;
+  font-weight: bold;
+}
