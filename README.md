@@ -1,4 +1,3 @@
-````markdown
 # 🎥 YouTube Downloader
 
 A server-side rendered YouTube video downloader built with **Node.js**, **Express.js**, **EJS**, **Socket.IO**, and **yt-dlp**.
@@ -128,4 +127,3 @@ http://localhost:3000
 ## 📄 License
 
 This project is open-source and available under the MIT License.
-````
